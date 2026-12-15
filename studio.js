@@ -8,7 +8,7 @@ const contenu={
  preventivi:['DOCUMENTI / PREVENTIVI','Preventivo video evento','Dal portale puoi aprire il preventivo originale e firmarlo nel flusso di firma.','In attesa di firma','Visualizza e firma'],
  fatture:['DOCUMENTI / FATTURE','Copia di cortesia n. 001','Qui ritrovi la copia di cortesia con la grafica GG Produzioni.','Documento di esempio','Visualizza copia di cortesia']
 };
-function el(tag,txt){let e=document.createElement(tag);e.textContent=txt;return e}
+function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 function render(){
  const name=q('cliente').value,c=contenu[key],card=q('dettaglio');
  q('profile').textContent=(owner?'Titolare · ':'')+name;
