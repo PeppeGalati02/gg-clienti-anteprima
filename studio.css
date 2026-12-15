@@ -10,3 +10,31 @@ main{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.04fr 1fr;
 .quote-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}.quote-fields label{margin:5px 0}.quote-fields .full{grid-column:1/-1}.quote-line{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:6px;align-items:end;border-top:1px solid var(--line);margin-top:7px;padding-top:7px}.quote-line label{margin:0}.quote-line button{margin:0}textarea{background:#151210;border:1px solid #665142;border-radius:8px;color:var(--cream);padding:10px;font:inherit;width:100%;min-height:77px;resize:vertical}.quote-doc{padding:clamp(15px,3vw,26px)}.quote-total{text-align:right;font-size:1.13rem}.clause{white-space:pre-wrap}.quote-sign{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}.quote-sign label:has(input[type=checkbox]){display:flex;align-items:center;gap:6px}.quote-sign input[type=checkbox]{width:auto;min-height:auto}@media(max-width:500px){.quote-fields{grid-template-columns:1fr}.quote-line{grid-template-columns:repeat(2,minmax(0,1fr))}.quote-line label:first-child{grid-column:1/-1}}
 
 .facdoc{margin-top:16px;background:white;color:#26211f;border:1px solid #e1d3c7;border-radius:4px;padding:clamp(20px,4vw,47px);font-size:.92rem;line-height:1.55}.facdoc .brand-img{display:block;width:85px;height:auto;margin:0 auto 15px}.facdoc h4{font-size:.93rem;margin:17px 0 5px;color:#69381c}.facdoc h3{line-height:1.23;font-size:1.23rem;letter-spacing:-.03em}.facdoc table{margin:.5rem 0}.facdoc .foot{border-top:1px solid #cab9a8;margin-top:24px;padding-top:5px;font-size:.73rem;color:#624a3d}.facdoc .fac-total{background:#f8eae0;padding:8px;font-weight:800}.facdoc .sig-display{display:block;max-width:100%;height:auto;border-bottom:1px solid #bca58e;margin:5px 0 11px}.pad-wrap{margin:11px 0 4px;display:grid;gap:6px}.pad-wrap label{color:inherit;margin:0}.signature-pad{display:block;width:100%;aspect-ratio:3.3/1;height:auto;background:white;border:1px solid #be9e84;border-radius:7px;touch-action:none;cursor:crosshair}.pad-wrap button{justify-self:start}.facdoc .sign-line{display:grid;grid-template-columns:1fr 1fr;gap:10px}.facdoc .sign-line p{border-bottom:1px solid #bca58e;min-height:44px}.quote-form details{border:1px solid var(--line);border-radius:8px;padding:0 10px;margin:6px 0}.facdoc .clauses{font-size:.88rem}.facdoc .owner-instructions{margin-bottom:12px}
+
+.gg-paper{background:#fffcf6;color:#241a15;line-height:1.42;padding:clamp(12px,3vw,24px)}
+.gg-doc-banner{padding:16px;margin:0 0 15px;background:#281a15;color:#fff4e8;border-bottom:4px solid #d86b37;display:grid;grid-template-columns:55px 1fr;gap:2px 13px;align-items:center}
+.gg-doc-banner img,.gg-doc-banner .brand-img{width:55px;margin:0;grid-row:span 3}
+.gg-doc-banner h3{margin:0;color:#ffeddc;font-size:clamp(1.48rem,4vw,2.4rem)}
+.gg-doc-banner p{color:#ffb68f;margin:0;font-size:.73rem;letter-spacing:.08em;font-weight:700}
+.gg-doc-brand{font-size:.77rem;letter-spacing:.14em;font-weight:850}
+.gg-paper h4{color:#873719;padding-bottom:3px;border-bottom:1px solid #e8ceb8;margin-top:16px}
+.gg-parties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.gg-box{padding:8px;background:#f8ede3;border:1px solid #e8cfb9;min-width:0}
+.gg-box small{color:#873719;font-size:.64rem;letter-spacing:.07em}
+.gg-data{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin:7px 0;gap:2px 6px;font-size:.76rem}
+.gg-data dt{font-weight:750;color:#6b4937}.gg-data dd{margin:0}
+.gg-data dt,.gg-data dd{overflow-wrap:anywhere;white-space:pre-wrap}
+.gg-table-wrap{overflow:auto}.gg-fattura table{font-size:.74rem;min-width:440px}
+.gg-fattura th,.gg-paper .fac-total{background:#f4dfcf;color:#532711}
+.gg-doc-total{color:#fff3e7!important;background:#7e3216;padding:8px;text-align:right;font-size:1.02rem;font-weight:850}
+@media(max-width:650px){.gg-parties{grid-template-columns:1fr}}
+@page{size:A4;margin:13mm}
+@media print{
+ html{color-scheme:light}body:has(.printing) *:not(.printing):not(.printing *):not(:has(.printing)){display:none!important}
+ body:has(.printing) :has(.printing){display:block!important;position:static!important;padding:0!important;margin:0!important;width:auto!important;max-width:none!important}
+ body:has(.printing) .printing{position:static!important;padding:0!important;width:100%!important}
+ .printing,.printing *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .gg-doc-banner,.gg-box,.gg-doc-total{break-inside:avoid}
+ .gg-parties{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .gg-paper h4{break-after:avoid}.gg-table-wrap{overflow:visible}.gg-fattura table{min-width:0}.gg-fattura thead{display:table-header-group}.gg-fattura tr{break-inside:avoid}
+}
